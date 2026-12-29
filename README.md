@@ -11,20 +11,10 @@ Official digital flagship for **Gandiv Media** (`https://gandivmedia.com/`), fou
 - **Routes:** `/`, `/about`, `/services`, `/work`, `/work/[slug]`, `/industries`, `/insights`, `/insights/[slug]`, `/contact`, `/privacy-policy`, `/terms`, `/sitemap.xml`, `/robots.txt`, `/api/contact`
 - **Media:** Pre-optimized AVIF + WebP + JPEG responsive images under `public/images/` served via `<picture>` with automatic `.jpg` fallback
 
-## Adding the Official Gandiv Media Logo
+## Official Gandiv Media Logo
 
-1. Place your official logo file (SVG, PNG, or WebP) inside `public/brand/` (e.g. `public/brand/gandiv-logo.png`).
-2. Update `BRAND_CONFIG.logo` in `src/config/brand.ts`:
-   ```ts
-   logo: {
-     src: "/brand/gandiv-logo.png",
-     lightSrc: null,
-     width: 180,
-     height: 44,
-     alt: "Gandiv Media official logo",
-   }
-   ```
-3. `src/components/BrandLogo.tsx` renders the untouched file without distortion or recoloring.
+- Integrated resized WebP (`public/brand/gandiv-logo.webp`) and PNG fallback (`public/brand/gandiv-logo.png`, `600×205`) assets trimmed cleanly without distorting or modifying the original artwork.
+- Configured in `src/config/brand.ts` (`BRAND_CONFIG.logo`) and rendered natively via `src/components/BrandLogo.tsx` across light mode, dark midnight mode, and the dark footer crest badge.
 
 ## Environment Variables (Analytics & Search Console)
 

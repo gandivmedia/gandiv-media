@@ -12,17 +12,17 @@ export const BRAND_CONFIG = {
     "https://wa.me/919064781961?text=Hello%20Gandiv%20Media%2C%20I%20would%20like%20to%20discuss%20a%20digital%20growth%20project.",
   location: "India · Serving Global & Local Brands",
   /**
-   * OFFICIAL LOGO ASSET SLOT:
-   * Drop your official uploaded logo files into /public/brand/ (never recreate or distort)
-   * and set `src` to "/brand/your-logo-file.svg" (or .png / .webp) plus exact dimensions.
-   * When `src` is null, BrandLogo renders an architectural wordmark with an explicit asset slot.
+   * OFFICIAL LOGO ASSET:
+   * Official uploaded Gandiv Media logo resized cleanly in /public/brand/
+   * preserving exact artwork geometry and aspect ratio (600x205).
    */
   logo: {
-    src: null as string | null,
+    src: "/brand/gandiv-logo.webp" as string | null,
+    fallbackSrc: "/brand/gandiv-logo.png" as string | null,
     lightSrc: null as string | null,
-    width: 180,
-    height: 44,
-    alt: "Gandiv Media official logo",
+    width: 600,
+    height: 205,
+    alt: "Gandiv Media — Divine Focus. Divine Power. official logo",
   },
   /**
    * SOCIAL MEDIA LINKS:

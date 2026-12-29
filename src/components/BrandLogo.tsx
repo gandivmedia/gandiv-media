@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { BRAND_CONFIG } from "@/config/brand";
 import styles from "./BrandLogo.module.css";
 
@@ -19,20 +18,27 @@ export function BrandLogo({
       : BRAND_CONFIG.logo.src;
 
   if (logoSrc) {
+    const imgSrc = BRAND_CONFIG.logo.fallbackSrc ?? logoSrc;
     return (
       <span
-        className={`${styles.logoWrapper} ${styles[size]}`}
+        className={`${styles.logoWrapper} ${styles[variant]} ${styles[size]}`}
         data-logo-slot="official-gandiv-logo"
       >
-        <Image
-          src={logoSrc}
-          alt={BRAND_CONFIG.logo.alt}
-          width={BRAND_CONFIG.logo.width}
-          height={BRAND_CONFIG.logo.height}
-          unoptimized
-          priority
-          className={styles.officialImg}
-        />
+        <picture className={styles.officialPicture}>
+          {logoSrc.endsWith(".webp") ? (
+            <source srcSet={logoSrc} type="image/webp" />
+          ) : null}
+          <img
+            src={imgSrc}
+            alt={BRAND_CONFIG.logo.alt}
+            width={BRAND_CONFIG.logo.width}
+            height={BRAND_CONFIG.logo.height}
+            decoding="sync"
+            loading="eager"
+            fetchPriority="high"
+            className={styles.officialImg}
+          />
+        </picture>
       </span>
     );
   }
