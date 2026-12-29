@@ -1,0 +1,179 @@
+.aboutSection {
+  border-block-end: 1px solid var(--gm-border-subtle);
+}
+
+.aboutGrid {
+  display: grid;
+  gap: clamp(2.5rem, 5vw, 4.25rem);
+  align-items: center;
+}
+
+@media (min-width: 64rem) {
+  .aboutGrid {
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  }
+}
+
+.visualCol {
+  display: grid;
+}
+
+.mediaShowcase {
+  display: grid;
+  gap: 1.15rem;
+}
+
+@media (min-width: 38rem) {
+  .mediaShowcase {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: stretch;
+  }
+}
+
+.founderPortraitCard {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--gm-radius-lg);
+  overflow: hidden;
+  border: 1px solid rgb(212 175 55 / 0.35);
+  background: var(--gm-bg-card);
+  box-shadow: var(--gm-shadow-card);
+}
+
+.portraitFrame {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #dde4ee 0%, #cfd8e6 100%);
+  flex: 1 0 auto;
+}
+
+.portraitImg {
+  inline-size: 100%;
+  block-size: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.portraitCaption {
+  padding: 1rem 1.2rem;
+  border-block-start: 1px solid var(--gm-border-subtle);
+  background: var(--gm-bg-card);
+  display: grid;
+  gap: 0.15rem;
+}
+
+.studioStack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.workspaceFrame {
+  border-radius: var(--gm-radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--gm-border-subtle);
+  box-shadow: var(--gm-shadow-card);
+}
+
+.workspaceImg {
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.founderBioCard {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1.25rem 1.35rem;
+  border-radius: var(--gm-radius-lg);
+  border: 1px solid var(--gm-border-subtle);
+  background: var(--gm-bg-card);
+  box-shadow: var(--gm-shadow-card);
+  flex: 1 0 auto;
+}
+
+.bioEyebrow,
+.founderRole {
+  font-family: var(--font-jakarta), sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gm-ink-accent);
+}
+
+.founderName {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--gm-ink-primary);
+}
+
+.founderNote {
+  font-size: var(--text-sm);
+  line-height: 1.62;
+  color: var(--gm-ink-muted);
+}
+
+.copyCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.heading {
+  margin-block-end: 1.25rem;
+}
+
+.lead {
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--gm-ink-muted);
+  max-inline-size: 58ch;
+  margin-block-end: 2rem;
+}
+
+.philosophyGrid {
+  display: grid;
+  gap: 1.15rem;
+  inline-size: 100%;
+  margin-block-end: 2.25rem;
+}
+
+.philosophyItem {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.25rem;
+  border-radius: var(--gm-radius-md);
+  border: 1px solid var(--gm-border-subtle);
+  background: var(--gm-bg-card);
+  box-shadow: 0 10px 26px -18px rgb(16 27 61 / 0.12);
+}
+
+.itemIcon {
+  color: var(--gm-ink-accent);
+  flex-shrink: 0;
+  margin-block-start: 0.2rem;
+}
+
+.itemTitle {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--gm-ink-primary);
+  margin-block-end: 0.35rem;
+}
+
+.itemText {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--gm-ink-muted);
+}
+
+.ctaWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}

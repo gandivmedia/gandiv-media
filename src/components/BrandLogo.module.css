@@ -1,0 +1,119 @@
+.logoWrapper {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.officialImg {
+  display: block;
+  inline-size: auto;
+  block-size: auto;
+  max-block-size: 2.5rem;
+  object-fit: contain;
+}
+
+.footer .officialImg {
+  max-block-size: 3rem;
+}
+
+.logoLockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.72rem;
+  flex-shrink: 0;
+}
+
+.assetSlot {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 2.45rem;
+  block-size: 2.45rem;
+  border-radius: 0.65rem;
+  background: var(--gm-navy-gradient);
+  border: 1px solid rgb(212 175 55 / 0.55);
+  box-shadow: 0 8px 18px -8px rgb(16 27 61 / 0.45);
+  flex-shrink: 0;
+}
+
+.footer .assetSlot {
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+}
+
+.slotCorner {
+  position: absolute;
+  inset: 3px;
+  border: 1px solid rgb(245 222 155 / 0.32);
+  border-radius: 0.45rem;
+  pointer-events: none;
+}
+
+.slotLabel {
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--gm-gold-bright);
+}
+
+.wordmarkGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.wordmarkMain {
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.footer .wordmarkMain {
+  font-size: 1.25rem;
+}
+
+.adaptive .wordmarkPrimary {
+  color: var(--gm-ink-primary);
+}
+
+.adaptive .wordmarkSecondary {
+  color: var(--gm-ink-gold);
+}
+
+.dark .wordmarkPrimary {
+  color: var(--gm-white);
+}
+
+.dark .wordmarkSecondary {
+  color: var(--gm-gold-bright);
+}
+
+.light .wordmarkPrimary {
+  color: var(--gm-navy);
+}
+
+.light .wordmarkSecondary {
+  color: var(--gm-gold-deep);
+}
+
+.wordmarkTagline {
+  font-family: var(--font-jakarta), sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--gm-soft-gray);
+  white-space: nowrap;
+}
+
+.adaptive .wordmarkTagline {
+  color: var(--gm-ink-muted);
+}
+
+.light .wordmarkTagline {
+  color: var(--gm-slate-ink);
+}

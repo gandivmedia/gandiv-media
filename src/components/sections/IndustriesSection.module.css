@@ -1,0 +1,121 @@
+.industriesSection {
+  border-block-end: 1px solid var(--gm-border-subtle);
+}
+
+.headerAction {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.industriesGrid {
+  list-style: none;
+  display: grid;
+  gap: 1.35rem;
+}
+
+@media (min-width: 44rem) {
+  .industriesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 72rem) {
+  .industriesGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.industryCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  padding: 1.5rem;
+  border-radius: var(--gm-radius-lg);
+  border: 1px solid var(--gm-border-subtle);
+  background: var(--gm-bg-card);
+  box-shadow: var(--gm-shadow-card);
+  transition:
+    transform 0.28s var(--ease-out-expo),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.industryCard:hover {
+  transform: translateY(-4px);
+  border-color: rgb(66 99 235 / 0.48);
+  box-shadow: var(--gm-shadow-hover);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.iconCircle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 2.7rem;
+  block-size: 2.7rem;
+  border-radius: 0.7rem;
+  background: var(--gm-navy-gradient);
+  color: var(--gm-gold-bright);
+  flex-shrink: 0;
+}
+
+.industryTitle {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--gm-ink-primary);
+}
+
+.detailBlock {
+  display: grid;
+  gap: 0.22rem;
+}
+
+.blockLabel,
+.blockLabelGold {
+  font-family: var(--font-jakarta), sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.blockLabel {
+  color: var(--gm-ink-accent);
+}
+
+.blockLabelGold {
+  color: var(--gm-ink-gold);
+}
+
+.blockCopy {
+  font-size: var(--text-sm);
+  line-height: 1.58;
+  color: var(--gm-ink-muted);
+}
+
+.focusList {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-block-start: auto;
+  padding-block-start: 0.45rem;
+}
+
+.focusChip {
+  padding: 0.24rem 0.6rem;
+  border-radius: var(--gm-radius-pill);
+  border: 1px solid var(--gm-border-subtle);
+  background: var(--gm-bg-surface-alt);
+  color: var(--gm-ink-primary);
+  font-size: 0.72rem;
+  font-weight: 600;
+}

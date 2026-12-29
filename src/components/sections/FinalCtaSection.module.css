@@ -1,0 +1,139 @@
+.ctaSection {
+  padding-block: clamp(2.5rem, 5vw, 4rem) clamp(3.5rem, 6vw, 5rem);
+}
+
+.ctaBanner {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  gap: 1.75rem 2rem;
+  align-items: center;
+  padding: clamp(2rem, 4.5vw, 3rem) clamp(1.5rem, 3.5vw, 2.75rem);
+  border-radius: clamp(1.15rem, 2vw, 1.5rem);
+  background: var(--gm-cta-gradient);
+  border: 1px solid rgb(212 175 55 / 0.36);
+  color: var(--gm-white);
+  box-shadow: var(--gm-shadow-dark);
+}
+
+@media (min-width: 66rem) {
+  .ctaBanner {
+    grid-template-columns: 1.25fr auto 1fr;
+  }
+}
+
+.leftCluster {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.1rem;
+}
+
+.paperPlaneIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 3.25rem;
+  block-size: 3.25rem;
+  border-radius: 0.9rem;
+  background: rgb(255 255 255 / 0.1);
+  border: 1px solid rgb(212 175 55 / 0.45);
+  color: var(--gm-gold-bright);
+  flex-shrink: 0;
+}
+
+.copyBlock {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.headline {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--gm-white);
+}
+
+.scriptAccent {
+  display: inline-block;
+  font-size: 1.18em;
+  color: var(--gm-gold-bright);
+  font-weight: 700;
+}
+
+.supportingText {
+  font-size: var(--text-sm);
+  line-height: 1.58;
+  color: #dbe2f4;
+  max-inline-size: 42ch;
+}
+
+.centerAction {
+  display: flex;
+}
+
+@media (max-width: 36rem) {
+  .centerAction :global(.btn) {
+    inline-size: 100%;
+  }
+}
+
+.rightContact {
+  display: grid;
+  gap: 0.85rem;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid rgb(255 255 255 / 0.16);
+}
+
+@media (min-width: 66rem) {
+  .rightContact {
+    padding-block-start: 0;
+    padding-inline-start: 1.75rem;
+    border-block-start: 0;
+    border-inline-start: 1px solid rgb(255 255 255 / 0.16);
+  }
+}
+
+.directLink {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-block-size: 2.75rem;
+  border-radius: var(--gm-radius-sm);
+  transition: transform 0.2s ease;
+}
+
+.directLink:hover {
+  transform: translateX(3px);
+}
+
+.directIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 2.35rem;
+  block-size: 2.35rem;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.14);
+  color: var(--gm-gold-bright);
+  flex-shrink: 0;
+}
+
+.directLink > span:last-child {
+  display: grid;
+  gap: 0.08rem;
+}
+
+.directKicker {
+  font-family: var(--font-jakarta), sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--gm-gold-bright);
+}
+
+.directValue {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--gm-white);
+  overflow-wrap: anywhere;
+}
