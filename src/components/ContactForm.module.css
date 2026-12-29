@@ -1,7 +1,8 @@
 .formCard {
   display: grid;
   gap: 1.45rem;
-  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  min-inline-size: 0;
+  padding: clamp(1.15rem, 3.5vw, 2.5rem);
   border-radius: var(--gm-radius-lg);
   border: 1px solid var(--gm-border-subtle);
   background: var(--gm-bg-card);
@@ -49,7 +50,7 @@
 
 .fieldRow {
   display: grid;
-  gap: 1.45rem;
+  gap: 1.25rem;
 }
 
 @media (min-width: 44rem) {
@@ -63,6 +64,7 @@
   flex-direction: column;
   align-items: stretch;
   gap: 0.3rem;
+  min-inline-size: 0;
 }
 
 .label {
@@ -90,6 +92,7 @@
 .select,
 .textarea {
   inline-size: 100%;
+  min-inline-size: 0;
   min-block-size: 3rem;
   padding: 0.72rem 0.95rem;
   border-radius: var(--gm-radius-sm);
@@ -157,7 +160,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 1rem;
-  padding: clamp(2rem, 4vw, 3rem);
+  padding: clamp(1.35rem, 4vw, 3rem);
   border-radius: var(--gm-radius-lg);
   border: 1px solid rgb(212 175 55 / 0.55);
   background: var(--gm-bg-card);
@@ -192,5 +195,12 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.85rem;
+  inline-size: 100%;
   margin-block-start: 0.5rem;
+}
+
+@media (max-width: 34rem) {
+  .successActions :global(.btn) {
+    inline-size: 100%;
+  }
 }

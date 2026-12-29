@@ -21,11 +21,12 @@
 .filterBar {
   display: flex;
   flex-wrap: wrap;
+  flex-wrap: balance;
   gap: 0.5rem;
 }
 
 .filterBtn {
-  min-block-size: 2.45rem;
+  min-block-size: max(2.45rem, var(--gm-target-min));
   padding: 0.42rem 0.95rem;
   border-radius: var(--gm-radius-pill);
   border: 1px solid var(--gm-border-subtle);
@@ -58,7 +59,7 @@
   display: flex;
   align-items: flex-start;
   gap: 0.75rem;
-  padding: 0.9rem 1.15rem;
+  padding: clamp(0.85rem, 2.5vw, 1rem) clamp(0.95rem, 2.8vw, 1.15rem);
   margin-block-end: 2rem;
   border-radius: var(--gm-radius-md);
   border: 1px solid var(--gm-border-subtle);
@@ -110,6 +111,7 @@
 
 .projectItem {
   display: flex;
+  min-inline-size: 0;
 }
 
 .projectCard {
@@ -127,10 +129,12 @@
     box-shadow 0.28s ease;
 }
 
-.projectCard:hover {
-  transform: translateY(-4px);
-  border-color: rgb(66 99 235 / 0.45);
-  box-shadow: var(--gm-shadow-hover);
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .projectCard:hover {
+    transform: translateY(-4px);
+    border-color: rgb(66 99 235 / 0.45);
+    box-shadow: var(--gm-shadow-hover);
+  }
 }
 
 .thumbLink {
@@ -152,8 +156,10 @@
   transition: transform 0.55s var(--ease-out-expo);
 }
 
-.projectCard:hover .thumbImg {
-  transform: scale(1.03);
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .projectCard:hover .thumbImg {
+    transform: scale(1.03);
+  }
 }
 
 .demoBadge {
@@ -174,7 +180,7 @@
 }
 
 .cardBody {
-  padding: 1.3rem 1.35rem 1.1rem;
+  padding: clamp(1rem, 2.6vw, 1.3rem) clamp(1.05rem, 2.8vw, 1.35rem) clamp(0.9rem, 2.2vw, 1.1rem);
   display: flex;
   flex-direction: column;
   flex: 1 0 auto;
@@ -205,10 +211,11 @@
 
 .cardFooter {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
-  padding: 0.85rem 1.35rem;
+  gap: 0.5rem 0.75rem;
+  padding: 0.8rem clamp(1.05rem, 2.8vw, 1.35rem);
   border-block-start: 1px solid var(--gm-border-subtle);
   background: var(--gm-bg-canvas);
 }
@@ -221,7 +228,7 @@
 }
 
 .viewProjectLink {
-  min-block-size: 2rem;
+  min-block-size: max(2.2rem, var(--gm-target-min));
   font-size: var(--text-xs);
 }
 
@@ -229,4 +236,10 @@
   display: flex;
   justify-content: center;
   margin-block-start: 2.5rem;
+}
+
+@media (max-width: 34rem) {
+  .footerAction :global(.btn) {
+    inline-size: 100%;
+  }
 }

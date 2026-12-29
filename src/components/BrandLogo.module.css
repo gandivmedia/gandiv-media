@@ -2,24 +2,27 @@
   display: inline-flex;
   align-items: center;
   flex-shrink: 0;
+  max-inline-size: 100%;
 }
 
 .officialImg {
   display: block;
   inline-size: auto;
   block-size: auto;
-  max-block-size: 2.5rem;
+  max-inline-size: min(46dvw, 12.5rem);
+  max-block-size: clamp(2rem, 4vw, 2.5rem);
   object-fit: contain;
 }
 
 .footer .officialImg {
-  max-block-size: 3rem;
+  max-inline-size: min(65dvw, 15rem);
+  max-block-size: clamp(2.5rem, 5vw, 3rem);
 }
 
 .logoLockup {
   display: inline-flex;
   align-items: center;
-  gap: 0.72rem;
+  gap: clamp(0.45rem, 1.5vw, 0.72rem);
   flex-shrink: 0;
 }
 
@@ -28,8 +31,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  inline-size: 2.45rem;
-  block-size: 2.45rem;
+  inline-size: clamp(2.05rem, 4.5vw, 2.45rem);
+  block-size: clamp(2.05rem, 4.5vw, 2.45rem);
   border-radius: 0.65rem;
   background: var(--gm-navy-gradient);
   border: 1px solid rgb(212 175 55 / 0.55);
@@ -38,8 +41,8 @@
 }
 
 .footer .assetSlot {
-  inline-size: 2.75rem;
-  block-size: 2.75rem;
+  inline-size: clamp(2.4rem, 5vw, 2.75rem);
+  block-size: clamp(2.4rem, 5vw, 2.75rem);
 }
 
 .slotCorner {
@@ -52,7 +55,7 @@
 
 .slotLabel {
   font-family: var(--font-space-grotesk), sans-serif;
-  font-size: 0.86rem;
+  font-size: clamp(0.76rem, 1.8vw, 0.86rem);
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--gm-gold-bright);
@@ -62,19 +65,20 @@
   display: flex;
   flex-direction: column;
   gap: 0.12rem;
+  min-inline-size: 0;
 }
 
 .wordmarkMain {
   font-family: var(--font-space-grotesk), sans-serif;
-  font-size: 1.08rem;
+  font-size: clamp(0.88rem, 0.8rem + 0.55vw, 1.08rem);
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.045em;
   line-height: 1;
   white-space: nowrap;
 }
 
 .footer .wordmarkMain {
-  font-size: 1.25rem;
+  font-size: clamp(1.08rem, 0.98rem + 0.5vw, 1.25rem);
 }
 
 .adaptive .wordmarkPrimary {
@@ -103,11 +107,10 @@
 
 .wordmarkTagline {
   font-family: var(--font-jakarta), sans-serif;
-  font-size: 0.65rem;
+  font-size: clamp(0.56rem, 0.52rem + 0.18vw, 0.65rem);
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.13em;
   color: var(--gm-soft-gray);
-  white-space: nowrap;
 }
 
 .adaptive .wordmarkTagline {

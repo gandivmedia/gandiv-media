@@ -112,8 +112,9 @@ export function HeroSection() {
 
           <p className={styles.metaLine}>
             <span>{BRAND_CONFIG.tagline}</span>
-            <span aria-hidden="true">·</span>
-            <span>Founded by {BRAND_CONFIG.founder}</span>
+            <span className={styles.metaFounder}>
+              Founded by {BRAND_CONFIG.founder}
+            </span>
           </p>
         </div>
 

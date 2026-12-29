@@ -259,6 +259,22 @@ export function SiteHeader() {
                     <span>Let&apos;s Talk</span>
                     <ArrowUpRight size={16} strokeWidth={2} aria-hidden="true" />
                   </Link>
+
+                  <div className={styles.mobileSocialRow} aria-label="Social media">
+                    {BRAND_CONFIG.socials.map((social) => (
+                      <a
+                        key={social.label}
+                        href={social.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={styles.socialPillMobile}
+                        onClick={closeMenu}
+                      >
+                        <span>{social.label}</span>
+                        <ArrowUpRight size={13} strokeWidth={2} aria-hidden="true" />
+                      </a>
+                    ))}
+                  </div>
                 </li>
               </ul>
             </nav>

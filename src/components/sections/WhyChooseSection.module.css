@@ -18,6 +18,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  min-inline-size: 0;
 }
 
 .heading {
@@ -38,9 +39,9 @@
 
 .pillarItem {
   display: flex;
-  gap: 1.15rem;
+  gap: clamp(0.85rem, 2.5vw, 1.15rem);
   align-items: flex-start;
-  padding: 1.15rem 1.3rem;
+  padding: clamp(1rem, 2.6vw, 1.2rem) clamp(1rem, 2.8vw, 1.3rem);
   border-radius: var(--gm-radius-md);
   border: 1px solid var(--gm-border-subtle);
   background: var(--gm-bg-canvas);
@@ -50,10 +51,12 @@
     transform 0.25s var(--ease-out-expo);
 }
 
-.pillarItem:hover {
-  border-color: rgb(66 99 235 / 0.48);
-  background: var(--gm-bg-card);
-  transform: translateX(4px);
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .pillarItem:hover {
+    border-color: rgb(66 99 235 / 0.48);
+    background: var(--gm-bg-card);
+    transform: translateX(4px);
+  }
 }
 
 .pillarNum {
@@ -68,6 +71,7 @@
 .pillarBody {
   display: grid;
   gap: 0.28rem;
+  min-inline-size: 0;
 }
 
 .pillarTitle {
@@ -85,10 +89,18 @@
 .actionWrap {
   display: flex;
   flex-wrap: wrap;
+  inline-size: 100%;
+}
+
+@media (max-width: 34rem) {
+  .actionWrap :global(.btn) {
+    inline-size: 100%;
+  }
 }
 
 .rightCol {
   position: relative;
+  min-inline-size: 0;
 }
 
 @media (min-width: 60rem) {
@@ -118,7 +130,7 @@
 }
 
 .plinthCaption {
-  padding: 1.5rem 1.75rem;
+  padding: clamp(1.15rem, 3vw, 1.5rem) clamp(1.15rem, 3.2vw, 1.75rem);
   border-block-start: 1px solid rgb(212 175 55 / 0.24);
   color: var(--gm-white);
 }

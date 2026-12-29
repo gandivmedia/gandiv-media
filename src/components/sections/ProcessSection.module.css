@@ -31,13 +31,13 @@
   gap: 1.25rem;
 }
 
-@media (min-width: 44rem) {
+@media (min-width: 42rem) {
   .stepsGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (min-width: 68rem) {
+@media (min-width: 64rem) {
   .stepsGrid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
@@ -45,15 +45,17 @@
 
 .stepItem {
   display: flex;
+  min-inline-size: 0;
 }
 
 .stepButton {
   inline-size: 100%;
+  min-inline-size: 0;
   text-align: start;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: clamp(1.4rem, 2.4vw, 1.85rem);
+  padding: clamp(1.15rem, 2.5vw, 1.85rem);
   border-radius: var(--gm-radius-lg);
   border: 1px solid var(--gm-border-subtle);
   background: var(--gm-bg-canvas);
@@ -66,9 +68,11 @@
     transform 0.28s var(--ease-out-expo);
 }
 
-.stepButton:hover {
-  transform: translateY(-3px);
-  border-color: rgb(66 99 235 / 0.45);
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .stepButton:hover {
+    transform: translateY(-3px);
+    border-color: rgb(66 99 235 / 0.45);
+  }
 }
 
 .stepActive .stepButton {
